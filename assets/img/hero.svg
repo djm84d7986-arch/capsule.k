@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Retro gradient tile">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#66f0a9"/><stop offset="1" stop-color="#9fd0ff"/></linearGradient></defs>
+  <rect width="800" height="480" fill="#14172a"/>
+  <circle cx="400" cy="240" r="180" fill="url(#g)" opacity=".6"/>
+  <rect x="130" y="120" width="540" height="240" fill="none" stroke="#ffffff" opacity=".25"/>
+  Sorry, your browser does not support inline SVG.
+</svg>

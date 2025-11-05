@@ -1,0 +1,68 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Digital Time Capsule — Explore</title>
+<link rel='stylesheet' href='assets/style.css'>
+</head><body>
+
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="header">
+      <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:16px;">
+        <div class="brand">
+          <img src="assets/img/hero.svg" class="logo" alt="Digital Time Capsule logo circle" />
+          <strong>Digital Time Capsule</strong>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html" >Home</a>
+          <a href="explore.html" aria-current="page">Explore</a>
+          <a href="gallery.html" >Gallery</a>
+          <a href="timeline.html" >Timeline</a>
+          <a href="about.html" >About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="container">
+  <section class="panel">
+    <h1 class="h1">Explore</h1>
+    <p>Open a “memory” tile. Each tile shows a short note, image, or sound from an earlier web era.</p>
+  </section>
+  <section class="grid cards" id="tiles" role="list">
+    <article class="card" role="listitem">
+      <img class="img" src="assets/img/grid.svg" alt="Teal pixel grid pattern" />
+      <h2 class="h2">Pop‑up Note</h2>
+      <p><button class="btn" onclick="openMemory('Remember dial‑up tones and busy chat rooms?')">Open</button></p>
+    </article>
+    <article class="card" role="listitem">
+      <img class="img" src="assets/img/hero.svg" alt="Gradient circle retro badge" />
+      <h2 class="h2">Old Website Header</h2>
+      <p><button class="btn" onclick="openMemory('Under construction gifs and blinking banners — pure nostalgia.')">Open</button></p>
+    </article>
+    <article class="card" role="listitem">
+      <div class="img" role="img" aria-label="Dark tile placeholder for audio clip"></div>
+      <h2 class="h2">Sound Memory</h2>
+      <p><button class="btn" onclick="openMemory('You hear the soft click of a CRT monitor turning on.')">Play</button></p>
+    </article>
+  </section>
+  <dialog id="memModal" class="panel" aria-labelledby="memTitle">
+    <h2 id="memTitle" class="h2">Memory</h2>
+    <p id="memText">…</p>
+    <form method="dialog"><button class="btn">Close</button></form>
+  </dialog>
+  <script>
+    const dlg = document.getElementById('memModal');
+    const textEl = document.getElementById('memText');
+    function openMemory(text){
+      textEl.textContent = text;
+      if(typeof dlg.showModal === 'function'){ dlg.showModal(); }
+      else { alert(text); }
+    }
+  </script>
+</main>
+    <footer class="container footer" role="contentinfo" style="margin-top:28px; padding-bottom:36px">
+      <hr style="border-color:rgba(255,255,255,.12)">
+      <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;">
+        <span>© Digital Time Capsule — Explore — Built by Kamel Simmons</span>
+        <span>Keyboard tip: press <span class="kbd">S</span> to jump to content</span>
+      </div>
+    </footer>
+    <script src="assets/main.js"></script>
+    
+</body></html>
